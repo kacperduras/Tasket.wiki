@@ -1,4 +1,6 @@
-When you add a library to your project and configure it properly, create a Tasket instance in main class (or where you're comfortable).  
+# Tasket [![Build Status](http://travis-ci.org/kacperduras/Tasket.svg?branch=master)](http://travis-ci.org/kacperduras/Tasket) [![Codacy Badge](https://api.codacy.com/project/badge/Grade/e5a8584f4c3e42278743b26d2764de21)](https://www.codacy.com/app/kacperduras/Tasket?utm_source=github.com&amp;utm_medium=referral&amp;utm_content=kacperduras/Tasket&amp;utm_campaign=Badge_Grade)
+
+When you add a library to your project and configure it properly, create a [Tasket](https://github.com/kacperduras/Tasket/blob/master/tasket-core/src/main/java/pl/kacperduras/tasket/Tasket.java) instance in main class (or where you're comfortable).  
 For example:
 ```java
 import org.bukkit.plugin.java.JavaPlugin;
@@ -23,7 +25,7 @@ public final class ExamplePlugin extends JavaPlugin {
 *Creating a Tasket instance is analogous to the other implementations.*
 
 #### How to create tasks?
-This is simple, you have to create a separate class, and in it methods, with the @Task annotation.  
+This is simple, you have to create a separate class, and in it methods, with the [@Task](https://github.com/kacperduras/Tasket/blob/master/tasket-core/src/main/java/pl/kacperduras/tasket/annotation/Task.java) annotation.  
 For example:
 ```java
 import org.apache.commons.lang3.Validate;
