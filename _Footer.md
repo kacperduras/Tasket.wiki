@@ -1,0 +1,1 @@
+Copyright © 2017-present, Kacper Duras, under [The Apache License, Version 2.0](http://raw.githubusercontent.com/kacperduras/Sqladect/master/LICENSE).
