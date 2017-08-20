@@ -10,7 +10,7 @@ If you are interested in using my addon, you can import it into your project via
 </repository>
 ```
 
-You also need to add to our project tasket-core, baze for this addon before you start work:
+You also need to add to our project [tasket-core](https://github.com/kacperduras/Tasket/tree/master/tasket-core), base for this addon before you start work:
 ```xml
 <dependency>
     <groupId>pl.kacperduras</groupId>
